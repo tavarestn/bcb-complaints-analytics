@@ -4,6 +4,7 @@
 ![python](https://img.shields.io/badge/python-3.12-blue)
 ![duckdb](https://img.shields.io/badge/SQL-DuckDB-yellow)
 ![data](https://img.shields.io/badge/data-Banco%20Central%20do%20Brasil-009c3b)
+![license](https://img.shields.io/badge/license-MIT-green)
 
 **Which Brazilian banks and fintechs generate the most upheld complaints per customer, and how has that
 changed since 2022?** A reproducible pipeline over the Central Bank of Brazil's public complaints ranking.
